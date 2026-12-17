@@ -8,6 +8,7 @@ export default defineConfig({
 		compatibilityFlags: ["global_fetch_strictly_public"],
 		entrypoint,
 		domains: ["solace.nandan.fyi"],
+		assets: { notFoundHandling: "404-page" },
 		observability: { enabled: true },
 	},
 });
